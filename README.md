@@ -19,21 +19,17 @@
   <img src="images/gripper.gif" alt="Close-up of the gripper rotating" width="480">
 </p>
 
-I built and wired this 4-axis SCARA robot arm from How To Mechatronics' open-source design: [SCARA Robot: How To Build Your Own Arduino Based Robot](https://howtomechatronics.com/projects/scara-robot-how-to-build-your-own-arduino-based-robot/) by Dejan Nedelkovski.
+My build of How To Mechatronics' open-source 4-axis SCARA arm ([tutorial](https://howtomechatronics.com/projects/scara-robot-how-to-build-your-own-arduino-based-robot/) by Dejan Nedelkovski). I 3D printed, assembled and wired the arm; all four axes and the gripper run under Arduino control.
 
-## Result
-
-The arm was fully 3D printed, assembled, wired and **working**: all four axes and the servo gripper move under Arduino control (see the GIFs above).
-
-- **4 degrees of freedom**: two arm joints, wrist rotation and a vertical Z axis on a lead screw with four linear rods
-- **Motors**: four NEMA 17 steppers with belt reductions, plus a servo-driven gripper
-- **Electronics**: Arduino UNO with a CNC shield and A4988 stepper drivers, on a 12 V supply
-- **Build**: every structural part 3D printed in PLA
+- **Axes:** two arm joints, wrist rotation and a lead-screw Z axis on four linear rods
+- **Actuation:** four NEMA 17 steppers with belt reductions and a servo gripper
+- **Electronics:** Arduino UNO, CNC shield, A4988 drivers, 12 V supply
+- **Structure:** 3D-printed PLA
 
 ## Design and code
 
-The design and code belong to How To Mechatronics. This repo only shows my build of it.
+The design and code belong to How To Mechatronics; this repository only documents my build.
 
-- **Build guide**: [How To Mechatronics SCARA tutorial](https://howtomechatronics.com/projects/scara-robot-how-to-build-your-own-arduino-based-robot/)
-- **Code** (Arduino firmware and Processing GUI): [SCARA Robot: Arduino and Processing Codes](https://howtomechatronics.com/download/scara-robot-arduino-and-processing-codes/)
-- **STL files for printing**: [Cults3D](https://cults3d.com/en/3d-model/various/scara-robot-arm)
+- [Build guide](https://howtomechatronics.com/projects/scara-robot-how-to-build-your-own-arduino-based-robot/)
+- [Arduino firmware and Processing GUI](https://howtomechatronics.com/download/scara-robot-arduino-and-processing-codes/)
+- [STL files](https://cults3d.com/en/3d-model/various/scara-robot-arm)
